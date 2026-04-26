@@ -1,0 +1,17 @@
+[
+  {
+    "id": "9c658262-5b94-4cc6-b1c4-b03e8b052567",
+    "nombre": "Matias Andres",
+    "dni": "70728405",
+    "telefono": "963 317 310",
+    "email": "matias.caceres@utec.edu.pe",
+    "ingresos_mensuales": 3000,
+    "alquiler_deseado": 1000,
+    "tipo_empleo": "Independiente con sustento",
+    "antiguedad_laboral": "6-12 meses",
+    "nivel_endeudamiento": "Menos del 20% de ingresos",
+    "historial_alquileres": "1 año o menos",
+    "fecha_registro": "2026-04-25T20:52:57.899263",
+    "score": 61
+  }
+]
